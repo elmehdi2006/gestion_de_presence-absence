@@ -15,8 +15,8 @@ export default function Hor() {
         <button className="menu" onClick={() => navigate("/om")}>Vue d'ensemble</button>
         <button className="menu" onClick={() => navigate("/emp")}>Employés</button>
         <button className="menu active" onClick={() => navigate("/hor")}>Horaires</button>
-        <button className="menu">Gestion</button>
-        <button className="menu">Archive</button>
+        <button className="menu " onClick={() => navigate("/ge")}>Gestion</button>
+        <button className="menu" onClick={() => navigate("/des")}>Archive</button>
       </div>
 
       <div className="main">
@@ -37,7 +37,7 @@ export default function Hor() {
           </div>
 
           <div className="info">
-          une mesage
+          un message
           </div>
 
           <button className="btn">Sauvegarder</button>

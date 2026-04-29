@@ -34,7 +34,11 @@
   overflow: hidden;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
 }
-
+.header-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 /* الصورة اللي فوق */
 .header-image img {
   width: 40%;

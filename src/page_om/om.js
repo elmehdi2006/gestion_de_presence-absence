@@ -62,10 +62,13 @@ export default function Om() {
         <button className="menu" onClick={() => navigate("/hor")}>
           Horaires
         </button>
-
-        <button className="menu">Gestion</button>
-        <button className="menu">Archive</button>
-      </div>
+ <button className="menu" onClick={() => navigate("/ge")}>
+         Gestion
+        </button>
+         <button className="menu" onClick={() => navigate("/des")}>
+         Archive
+        </button>
+       </div>
 
       {/* ===== MAIN ===== */}
       <div className="main">

@@ -1,6 +1,5 @@
 import React from "react";
 import "./log.css";
-
 import img from "../assets/5.jpg";
 import bg from "../assets/bg.jpg";
 export default function Login() {

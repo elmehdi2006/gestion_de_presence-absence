@@ -1,0 +1,204 @@
+/* CONTAINER */
+.emp-container {
+  padding: 25px;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg,  #ffffff);
+  min-height: 100vh;
+}
+
+/* HEADER */
+.emp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.emp-logo {
+  display: flex;
+  align-items: center;
+  gap: px;
+}
+
+.emp-logo img {
+  width: 100px;
+}
+
+.emp-logout-btn {
+  background: linear-gradient(135deg, #ff0000, #ed0606);
+  color: rgb(12, 12, 12);
+  padding: 10px 40px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.emp-logout-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgb(15, 15, 15);
+}
+
+/* GREETING */
+.emp-greeting {
+  margin: 30px 0;
+}
+
+/* CLOCK */
+.emp-clock-box {
+  background: linear-gradient(135deg, #000000, #000000);
+  color: rgb(255, 252, 252);
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  animation: empFade 1s ease;
+}
+
+.emp-time {
+  font-size: 105px;
+  letter-spacing: 5px;
+  animation: empPulse 2s infinite alternate;
+}
+
+/* BUTTONS */
+.emp-actions {
+  margin-top: 55px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.emp-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 42px;
+  border-radius: 18px;
+  color: rgb(9, 9, 9);
+  cursor: pointer;
+  transition: all 0.5s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.emp-btn:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.emp-btn:active {
+  transform: scale(0.95);
+}
+
+/* Ripple */
+.emp-btn::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  background: rgba(255,255,255,0.3);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: 0.4s;
+}
+
+.emp-btn:active::after {
+  width: 200px;
+  height: 200px;
+}
+
+/* COLORS */
+.emp-checkin {
+  background: linear-gradient(135deg, #36c892, #36c094);
+}
+
+.emp-checkout {
+  background: linear-gradient(135deg, #f00000, #dc2626);
+}
+
+/* SUCCESS */
+.emp-success {
+  background: linear-gradient(135deg, #25c760, #189e49);
+  animation: empSuccess 0.5s ease;
+}
+
+/* STATUS */
+.emp-status {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.emp-card {
+  flex: 1;
+  background: rgba(254, 254, 254, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.5s;
+}
+
+.emp-card:hover {
+  transform: translateY(-5px);
+}
+
+/* COLORS TEXT */
+.emp-green { color: #10b981; }
+.emp-red { color: #ef4444; }
+.emp-blue { color: #3b82f6; }
+
+/* FOOTER */
+.emp-footer {
+  margin-top: 20px;
+  text-align: center;
+  color: #555;
+}
+/* TOAST */
+.emp-toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  animation: toastSlide 0.5s ease;
+  z-index: 999;
+}
+
+@keyframes toastSlide {
+  from {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+/* ANIMATIONS */
+@keyframes empPulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+@keyframes empFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes empSuccess {
+  0% { transform: scale(0.9); opacity: 0.5; }
+  100% { transform: scale(1); opacity: 1; }
+}
